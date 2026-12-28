@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TimberBolt</title>
+  <meta name="description" content="Privacy Policy for TimberBolt: Screw Puzzle Android application." />
+  <style>
+    :root {
+      --bg-top: #2a180d;
+      --bg-bottom: #180d07;
+      --card: #331e11;
+      --card-border: rgba(217, 164, 65, 0.35);
+      --text: #f5ebd9;
+      --muted: #c9b59a;
+      --accent: #e5b34b;
+      --accent-soft: rgba(229, 179, 75, 0.14);
+      --link: #ffd473;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.68;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%) fixed;
+      min-height: 100vh;
+      padding: 24px 16px 48px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 36px 24px 28px;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.38);
+      margin-bottom: 22px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--card-border);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.8rem, 4vw, 2.35rem);
+      line-height: 1.2;
+      color: #fff6e6;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .meta {
+      margin-top: 14px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    main {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      padding: 28px 28px 32px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.34);
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.25rem;
+      color: var(--accent);
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(229, 179, 75, 0.2);
+    }
+
+    main > h2:first-child {
+      margin-top: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 8px 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255, 212, 115, 0.35);
+    }
+
+    a:hover,
+    a:focus {
+      border-bottom-color: var(--link);
+    }
+
+    .callout {
+      background: rgba(0, 0, 0, 0.22);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 14px 0 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    code {
+      background: rgba(0, 0, 0, 0.3);
+      color: var(--link);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+      padding: 0 12px;
+    }
+
+    @media (max-width: 600px) {
+      header,
+      main {
+        padding: 22px 18px;
+        border-radius: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">TimberBolt &middot; Legal</div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">TimberBolt: Screw Puzzle (Android)</p>
+      <p class="meta">
+        Package ID: <code>com.aistudio.timberbolt.kxmpzq</code> &nbsp;|&nbsp;
+        Effective Date: December 28, 2026
+      </p>
+    </header>
+
+    <main>
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains how <strong>TimberBolt</strong> (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) handles information when you play the <strong>TimberBolt: Screw Puzzle</strong> mobile application on Android. We designed TimberBolt to respect your privacy: the game does not require an account, login, or personal profile, and we do not operate servers that store your personal information.
+      </p>
+
+      <h2>2. Information Stored Locally on Your Device</h2>
+      <p>
+        To save your game progress and preferences, TimberBolt stores gameplay data locally on your device using Android <code>SharedPreferences</code> (<code>timberbolt_save_v1</code>). This local data includes:
+      </p>
+      <ul>
+        <li>Completed levels, star ratings, scores, and perfect-solve records</li>
+        <li>In-game coins, hearts, daily reward streaks, and power-up counts</li>
+        <li>Unlocked and equipped wood themes, screw skins, and achievements</li>
+        <li>Audio, haptic feedback, and graphics quality settings</li>
+      </ul>
+      <p>
+        If Android Auto Backup is enabled on your device, Android may back up this local save file to your personal Google account so your progress can be restored when you reinstall the app or switch devices. We do not have access to your backup data.
+      </p>
+
+      <h2>3. Information Collected by Third-Party Advertising (Google AdMob)</h2>
+      <p>
+        TimberBolt is free to play and uses <strong>Google AdMob</strong> to display Banner, Interstitial, and optional Rewarded advertisements. While we do not directly collect personal data, the Google Mobile Ads SDK may automatically collect and process certain information to deliver, measure, and prevent fraud in ads, including:
+      </p>
+      <ul>
+        <li>Google Advertising ID (<code>AD_ID</code>) and app set identifiers</li>
+        <li>IP address (which may be used to estimate general/approximate location, such as country or city)</li>
+        <li>Device information (model, operating system version, language, screen size, and network type)</li>
+        <li>Ad interaction data (ad impressions, views, video completions, and clicks)</li>
+        <li>Performance and diagnostic data (crash logs and SDK stability metrics)</li>
+      </ul>
+      <div class="callout">
+        Please review Google&rsquo;s privacy practices for complete details on how Google AdMob processes data:
+        <br />
+        &bull; <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+        <br />
+        &bull; <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google uses information from apps that use Ads</a>
+        <br />
+        &bull; <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Privacy &amp; Data Safety</a>
+      </div>
+
+      <h2>4. App Permissions</h2>
+      <p>TimberBolt requests only the minimal permissions needed to function and display ads:</p>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code> &mdash; Required to load Google AdMob advertisements and check connectivity.</li>
+        <li><code>VIBRATE</code> &mdash; Used for optional subtle haptic feedback during screw interactions (you can turn this off in Settings).</li>
+        <li><code>com.google.android.gms.permission.AD_ID</code> &amp; Android AdServices permissions &mdash; Included by the Google Mobile Ads SDK to support advertising, attribution, and frequency capping.</li>
+      </ul>
+      <p>
+        TimberBolt does <strong>not</strong> access your contacts, camera, microphone, photos/media files, precise GPS location, SMS, or phone calls.
+      </p>
+
+      <h2>5. Your Privacy Choices &amp; Controls</h2>
+      <ul>
+        <li><strong>Opt out of personalized ads or reset your Advertising ID:</strong> On Android, go to <em>Settings &rarr; Google &rarr; Ads</em> (or <em>Settings &rarr; Privacy &rarr; Ads</em>) to delete or reset your Advertising ID or opt out of ads personalization.</li>
+        <li><strong>Manage Google ad preferences:</strong> Visit <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a>.</li>
+        <li><strong>Optional rewarded ads:</strong> Rewarded video ads are strictly voluntary; you choose whether to watch them for in-game rewards such as extra hearts or bonus coins.</li>
+        <li><strong>Delete local game data:</strong> You can permanently erase all saved progress and preferences at any time by clearing the app&rsquo;s storage in Android Settings or uninstalling TimberBolt.</li>
+        <li><strong>Haptics &amp; Audio:</strong> You can toggle sound effects, music, and vibration inside the in-game Settings menu.</li>
+      </ul>
+
+      <h2>6. Children&rsquo;s Privacy</h2>
+      <p>
+        TimberBolt is intended for a general audience and is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information through a third-party service, please contact us and we will take appropriate steps to address the issue.
+      </p>
+
+      <h2>7. Data Retention &amp; Security</h2>
+      <p>
+        Because TimberBolt does not operate its own user database or account servers, your game data remains solely on your device (and your personal Google backup if enabled) until you clear app storage or uninstall the app. Data processed by Google AdMob is transmitted over encrypted HTTPS connections and retained in accordance with Google&rsquo;s retention policies.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates, new features, or legal/platform requirements. Any changes will be posted on this page with an updated Effective Date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions or concerns about this Privacy Policy or TimberBolt, please contact us at:
+        <br />
+        <strong>Email:</strong> <a href="mailto:shahabuddinkhan67287@gmail.com">shahabuddinkhan67287@gmail.com</a>
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 TimberBolt: Screw Puzzle. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
